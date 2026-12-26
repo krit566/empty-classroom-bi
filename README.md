@@ -29,10 +29,12 @@ The full [topic brief](docs/topic_brief.md) has the audience, tools and expected
 
 ## Dataset
 
+The data files are not stored in this repo, because UDISE+ limits passing its data on. Running the [notebook](notebooks/week1_dataset_check.ipynb) builds both from the public sources credited below.
+
 | File | Rows | Covers |
 |---|---|---|
-| [`state_enrolment_2022_2025.csv`](data/state_enrolment_2022_2025.csv) | 2,160 | Enrolment by state, year, management and level |
-| [`state_schools_teachers_2022_2024.csv`](data/state_schools_teachers_2022_2024.csv) | 288 | Schools and teachers by state, year and management |
+| `state_enrolment_2022_2025.csv` | 2,160 | Enrolment by state, year, management and level |
+| `state_schools_teachers_2022_2024.csv` | 288 | Schools and teachers by state, year and management |
 
 The notebook stops with an error if the levels don't add up to the published totals, or if the 36 states and union territories don't add up to the published India figures for 2022-23 and 2023-24. For 2024-25 it checks the levels against the export's own total column. Neither file has missing values. See the [data notes](data/README.md) for column meanings and limits.
 
@@ -51,7 +53,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/week1_dataset_check.ipynb
 ```
 
-The notebook downloads its source tables, so it needs an internet connection.
+The notebook downloads its source tables, so it needs an internet connection. It saves the two CSV files in `data/`, or in the session's own files if you use Colab.
 
 ## Plan
 

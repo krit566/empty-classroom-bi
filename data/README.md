@@ -1,6 +1,8 @@
 # Data
 
-Both files are state-level tables built by [`notebooks/week1_dataset_check.ipynb`](../notebooks/week1_dataset_check.ipynb). They cover all 36 states and union territories and contain no school-level or personal records.
+The data files are not stored in this repo, because UDISE+ limits passing its data on. Run [`notebooks/week1_dataset_check.ipynb`](../notebooks/week1_dataset_check.ipynb) to build both of them in this folder.
+
+They are state-level tables that cover all 36 states and union territories and contain no school-level or personal records.
 
 ## state_enrolment_2022_2025.csv
 
