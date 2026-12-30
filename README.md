@@ -4,7 +4,7 @@ Government school enrolment in India fell from 13.62 crore students in 2022-23 t
 
 It is written for state education departments and Samagra Shiksha planners.
 
-**Status: Week 1 of 9.** The problem is scoped and the dataset is built and checked. The state-by-state analysis has not started yet.
+**Status: Week 2 of 9.** The dataset is built, cleaned and explored for the first time. The three questions below are not answered yet.
 
 ## What the national totals show
 
@@ -18,6 +18,13 @@ Enrolment in crore (1 crore = 10 million):
 | Others | 0.52 | 0.50 | 0.47 | -0.05 |
 
 Private schools grew while government schools shrank, but national totals alone can't show that students moved from one to the other. That is question 2 below.
+
+## First look at the states (Week 2)
+
+- 35 of the 36 states and union territories lost government school students between 2022-23 and 2024-25. The median change was -8.4%.
+- Bihar (32.0 lakh) and Uttar Pradesh (31.3 lakh) lost the most. Together they make up 43% of the national net fall.
+
+The cleaning steps, summary outputs and charts are in the [Week 2 notebook](notebooks/week2_eda.ipynb). The [SQL file](sql/week2_queries.sql) holds separate practice queries on two sample databases, not on this project's data.
 
 ## Questions
 
@@ -53,12 +60,12 @@ pip install -r requirements.txt
 jupyter notebook notebooks/week1_dataset_check.ipynb
 ```
 
-The notebook downloads its source tables, so it needs an internet connection. It saves the two CSV files in `data/`, or in the session's own files if you use Colab.
+The notebook downloads its source tables, so it needs an internet connection. It saves the two CSV files in `data/`, or in the session's own files if you use Colab. The Week 2 notebook uses those files, and builds them first if they are missing.
 
 ## Plan
 
 - [x] **Week 1:** topic brief, dataset and data checks
-- [ ] **Week 2 (planned):** explore how enrolment changed in each state
+- [x] **Week 2:** SQL practice, data cleaning and a first look at how enrolment changed in each state
 - [ ] **Later weeks (planned):** answer the three questions, build a Looker Studio dashboard, rank states by urgency and recommend a first action for each priority state
 
 ## Data credit

@@ -5,3 +5,6 @@ __pycache__/
 
 # built by the notebook, not published here
 *.csv
+
+# copy of the Week 1 notebook that Week 2 downloads when the data is missing
+week1_build.ipynb
