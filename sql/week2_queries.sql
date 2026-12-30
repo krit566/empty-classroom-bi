@@ -81,7 +81,8 @@ FROM crime_scene_report
 WHERE date = 20180115 AND type = 'murder' AND city = 'SQL City';
 
 -- Step 2: Read the interviews of the two witnesses
--- Witness 1 lives in the last house on Northwestern Dr, and witness 2 is Annabel on Franklin Ave
+-- Witness 1 lives in the last house on Northwestern Dr
+-- Witness 2 is Annabel on Franklin Ave
 SELECT person.name, interview.transcript
 FROM person
 INNER JOIN interview ON person.id = interview.person_id
